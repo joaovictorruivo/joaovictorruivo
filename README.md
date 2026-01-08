@@ -13,4 +13,4 @@ meus conhecimentos em backend e aplicações web.
 - Git e GitHub
 
 ## 📂 Projetos em destaque
-- 🍽️ Sistema para Restaurante (ASP.NET MVC)
+- 🍽️ Sistema para Restaurante (Aplicativo de Restaurante) (ASP.NET MVC)
